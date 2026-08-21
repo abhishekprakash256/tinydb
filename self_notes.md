@@ -16,6 +16,6 @@ source .venv/bin/activate    #start the env
 #### To run the test 
 
 ```bash
-pytest
+pytest  
 
 ```
