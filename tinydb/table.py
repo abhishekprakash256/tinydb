@@ -12,9 +12,9 @@ from typing import (
     overload
 )
 
-from .queries import QueryLike
-from .storages import Storage
-from .utils import LRUCache
+from .queries import QueryLike    #explain queryLike
+from .storages import Storage     #need to undertand storage 
+from .utils import LRUCache     #understand LRUcache
 
 __all__ = ('Document', 'Table')
 
