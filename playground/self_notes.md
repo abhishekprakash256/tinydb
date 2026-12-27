@@ -37,6 +37,18 @@ tinydb (folder) - has the tinydb files
 
 - the main database.py create the TinnyDB class , uses the json from python and made in storages file
 
+storage.py ( file ) -> 
+- this create the JSONStorage, that stores the data and create file  , a touch function to create the json file and other class to do operations
+
+
+middlewares.py ( file ) -> 
+- this creates the middleware layer write the data to the cache and write the data to the db for faster access
+
+
+operations.py ( file ) -> 
+- the file is for adding the operations, use the MutableMapping to create the data and add changing operations
+
+
 
 
 
