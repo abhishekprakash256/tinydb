@@ -48,7 +48,15 @@ middlewares.py ( file ) ->
 operations.py ( file ) -> 
 - the file is for adding the operations, use the MutableMapping to create the data and add changing operations
 
+utils.py (file) -> 
+- the file is has FrozenDict and LRUCache 
 
+queries.py ( file ) ->
+- the file is 
+
+
+table.py (file) ->
+- the file is used for - 
 
 
 
